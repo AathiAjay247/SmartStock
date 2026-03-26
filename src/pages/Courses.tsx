@@ -52,7 +52,7 @@ const Courses: React.FC = () => {
                             {(currentUser?.role === 'Admin' || currentUser?.role === 'Instructor') && (
                                 <TableCell align="right">Assigned To</TableCell>
                             )}
-                            <TableCell align="right">Actions</TableCell>
+                            <TableCell align="right">Stock Actions</TableCell>
                         </TableRow>
                     </TableHead>
                     <TableBody>
